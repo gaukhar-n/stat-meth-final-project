@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T18:37:26Z",
+  "_captured_run_id": "r_8a6537d498904e8db30a4b773f6b92b1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Model fitted successfully with 25 observations",
+    "Distribution: NEGBIN"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

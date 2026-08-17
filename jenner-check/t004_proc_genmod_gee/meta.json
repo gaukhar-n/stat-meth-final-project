@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_proc_genmod_gee",
+  "source_file": "code.sas",
+  "source_blob_sha": "d0bf8ff32a384e4d0a7fe7c170a18d0968ba73b7",
+  "source_commit": "5d7b0ea241f0388c6292f57844efa14d29d563ed",
+  "notes": "Their bivariate model-selection GEE fit (deaths ~ GDP, negative-binomial, AR(1) working correlation, subject=country) from the 'bivariate analysis' section of code.sas, run unmodified against the 25-row inline sample."
+}

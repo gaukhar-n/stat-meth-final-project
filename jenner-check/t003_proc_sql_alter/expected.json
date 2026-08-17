@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T18:37:16Z",
+  "_captured_run_id": "r_7df22cd098634d8e8d3319540eed4a49",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table gnb_final altered.",
+    "NOTE: 10 row(s) updated in gnb_final.",
+    "PROC PRINT completed: 10 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
