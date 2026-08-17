@@ -1,0 +1,47 @@
+        The GENMOD Procedure         
+          Model Information          
+
+Item                            Value
+----------------------  -------------
+Response Variable       num_deaths_ap
+Distribution                   negbin
+Link Function                     log
+Number of Observations             25
+
+                        Analysis Of GEE Parameter Estimates                        
+
+Parameter  Estimate  Standard Error  Lower 95% CL  Upper 95% CL         Z  Pr > |Z|
+---------  --------  --------------  ------------  ------------  --------  --------
+Intercept    6.5830          0.3047        5.9858        7.1803   21.6033    <.0001
+GDP          0.0000          0.0000        0.0000        0.0000   21.5524    <.0001
+
+         Criteria For Assessing Goodness Of Fit          
+
+Criterion                       DF        Value  Value/DF
+------------------------  --------  -----------  --------
+Deviance                        23      22.4742    0.9771
+Scaled Deviance                 23      22.4742    0.9771
+Pearson Chi-Square              23      11.7912    0.5127
+Scaled Pearson X2               23      11.7912    0.5127
+Log Likelihood                      120525.3662          
+Full Log Likelihood                   -192.7605          
+AIC (smaller is better)                389.5211          
+AICC (smaller is better)               390.0665          
+BIC (smaller is better)                391.9588          
+
+    GEE Model Information    
+
+Item                    Value
+-------------------  --------
+Subject Effect        COUNTRY
+Working Correlation        ar
+
+                Working Correlation Matrix                
+
+Row           Col1      Col2      Col3      Col4      Col5
+--------  --------  --------  --------  --------  --------
+Row1        1.0000    1.0010    1.0010    1.0010    1.0010
+Row2        1.0010    1.0000    1.0010    1.0010    1.0010
+Row3        1.0010    1.0010    1.0000    1.0010    1.0010
+Row4        1.0010    1.0010    1.0010    1.0000    1.0010
+Row5        1.0010    1.0010    1.0010    1.0010    1.0000

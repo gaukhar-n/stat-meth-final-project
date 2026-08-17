@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_proc_freq",
+  "source_file": "code.sas",
+  "source_blob_sha": "d0bf8ff32a384e4d0a7fe7c170a18d0968ba73b7",
+  "source_commit": "5d7b0ea241f0388c6292f57844efa14d29d563ed",
+  "notes": "Their PROC FREQ step (frequency table of num_deaths_ap) run against the same 25-row inline sample as t001. Dropped the plots=freqplot ODS-graphics option from their original call to keep the bundle to core tabular output; the FREQ logic itself is unmodified."
+}

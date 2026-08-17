@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_proc_sgplot",
+  "source_file": "code.sas",
+  "source_blob_sha": "d0bf8ff32a384e4d0a7fe7c170a18d0968ba73b7",
+  "source_commit": "5d7b0ea241f0388c6292f57844efa14d29d563ed",
+  "notes": "Their exploratory-data-analysis plot: PBSPLINE smoothed line of num_deaths_ap over year, one line per country (LINEATTRS/nomarkers options preserved), run unmodified against the 25-row inline sample. Produces SVG/PNG ODS graphics output."
+}

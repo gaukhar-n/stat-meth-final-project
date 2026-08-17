@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_proc_genmod_interaction",
+  "source_file": "code.sas",
+  "source_blob_sha": "d0bf8ff32a384e4d0a7fe7c170a18d0968ba73b7",
+  "source_commit": "5d7b0ea241f0388c6292f57844efa14d29d563ed",
+  "notes": "Their interaction-effect test from the 'Test for interaction effect' section: negative-binomial GEE with a CFT*ELC cross term, run against the 25-row inline sample."
+}

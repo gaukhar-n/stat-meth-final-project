@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_proc_means",
+  "source_file": "code.sas",
+  "source_blob_sha": "d0bf8ff32a384e4d0a7fe7c170a18d0968ba73b7",
+  "source_commit": "5d7b0ea241f0388c6292f57844efa14d29d563ed",
+  "notes": "Their PROC MEANS step (n mean var min max by class=country) run against a 25-row inline sample (5 countries x 5 years) drawn from the repo's own final.sas7bdat. Original read GNB.final via PROC IMPORT from a local CSV path (Z:\\Downloads\\...); that path is substituted with inline DATALINES of the same shape."
+}

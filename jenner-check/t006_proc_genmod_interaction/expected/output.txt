@@ -1,0 +1,50 @@
+        The GENMOD Procedure         
+          Model Information          
+
+Item                            Value
+----------------------  -------------
+Response Variable       num_deaths_ap
+Distribution                   negbin
+Link Function                     log
+Number of Observations             25
+
+                        Analysis Of GEE Parameter Estimates                        
+
+Parameter  Estimate  Standard Error  Lower 95% CL  Upper 95% CL         Z  Pr > |Z|
+---------  --------  --------------  ------------  ------------  --------  --------
+Intercept  131.2246         88.2922      -41.8280      304.2773    1.4863    0.1372
+CFT         -3.4067          2.3809       -8.0733        1.2599   -1.4308    0.1525
+ELC         -1.2364          0.8751       -2.9517        0.4789   -1.4128    0.1577
+TIME        -0.0218          0.0166       -0.0544        0.0107   -1.3157    0.1883
+CFT*ELC      0.0340          0.0237       -0.0125        0.0805    1.4326    0.1520
+
+         Criteria For Assessing Goodness Of Fit          
+
+Criterion                       DF        Value  Value/DF
+------------------------  --------  -----------  --------
+Deviance                        20      20.3997    1.0200
+Scaled Deviance                 20      20.3997    1.0200
+Pearson Chi-Square              20      10.2363    0.5118
+Scaled Pearson X2               20      10.2363    0.5118
+Log Likelihood                      120526.4035          
+Full Log Likelihood                   -191.7233          
+AIC (smaller is better)                393.4465          
+AICC (smaller is better)               396.6044          
+BIC (smaller is better)                399.5409          
+
+    GEE Model Information    
+
+Item                    Value
+-------------------  --------
+Subject Effect        COUNTRY
+Working Correlation      exch
+
+                Working Correlation Matrix                
+
+Row           Col1      Col2      Col3      Col4      Col5
+--------  --------  --------  --------  --------  --------
+Row1        1.0000    0.8806    0.8806    0.8806    0.8806
+Row2        0.8806    1.0000    0.8806    0.8806    0.8806
+Row3        0.8806    0.8806    1.0000    0.8806    0.8806
+Row4        0.8806    0.8806    0.8806    1.0000    0.8806
+Row5        0.8806    0.8806    0.8806    0.8806    1.0000

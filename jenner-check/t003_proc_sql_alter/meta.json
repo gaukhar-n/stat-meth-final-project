@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_proc_sql_alter",
+  "source_file": "code.sas",
+  "source_blob_sha": "d0bf8ff32a384e4d0a7fe7c170a18d0968ba73b7",
+  "source_commit": "5d7b0ea241f0388c6292f57844efa14d29d563ed",
+  "notes": "Their derived-column technique: PROC SQL ALTER TABLE ADD followed by UPDATE SET time=year-2011, run unmodified against a 10-row inline sample (2 countries x 5 years) with the pre-computed time column dropped so the ALTER+UPDATE step genuinely rebuilds it."
+}
